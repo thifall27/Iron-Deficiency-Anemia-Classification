@@ -149,7 +149,10 @@ Pullakhandam, S., & McRoy, S. (2024). Classification and explanation of iron def
 
   
 Author
+
 Purwanti Nurthifal
+
 Department of AI and Big Data
+
 Soonchunhyang University, South Korea
 
