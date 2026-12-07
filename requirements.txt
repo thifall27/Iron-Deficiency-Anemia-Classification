@@ -1,6 +1,4 @@
 # Dependencies for IDA_Classification.ipynb
-# Original thesis environment versions were not recorded.
-# Exact numerical reproducibility has not been verified.
 numpy
 pandas
 matplotlib
