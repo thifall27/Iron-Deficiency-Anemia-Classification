@@ -21,7 +21,7 @@ The cleaned dataset was obtained from Pullakhandam and McRoy (2024), based on th
 | Training observations | 15,996 |
 | Test observations | 3,999 |
 
-Non-IDA means not classified as iron deficiency anemia. See [dataset documentation](data/README.md) for attribution, preprocessing and license information. The source repository declares CC BY 4.0; any dataset-specific or third-party terms should be checked before redistribution.
+Non-IDA means not classified as iron deficiency anemia. See [dataset documentation](Data/README.md) for attribution, preprocessing and license information. The source repository declares CC BY 4.0; any dataset-specific or third-party terms should be checked before redistribution.
 
 Experimental design
 Two classifiers are evaluated with four training configurations each, producing eight pipelines.
