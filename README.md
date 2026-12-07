@@ -107,9 +107,14 @@ iron-deficiency-anemia-classification/
 ├── README.md
 ├── IDA_Classification.ipynb
 ├── requirements.txt
-└── data/
-    ├── README.md
-    └── cleaned_data_with_categorical_variables.csv
+├── data/
+│   ├── README.md
+│   └── cleaned_data_with_categorical_variables.csv
+└── results/
+    └── figures/
+        ├── confusion_matrix.png
+        ├── experimental_workflow.png
+        └── threshold_analysis.png
 ```
 
 The CSV may be obtained from the original repository if it is not redistributed here. The dependency file is intended to document a tested environment once finalized. Running the notebook generates research figures in results/figures/, including OOF precision comparison, threshold trade-off, final confusion matrix and exploratory F1 comparison.
