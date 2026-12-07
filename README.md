@@ -114,10 +114,10 @@ iron-deficiency-anemia-classification/
 
 The CSV may be obtained from the original repository if it is not redistributed here. The dependency file is intended to document a tested environment once finalized. Running the notebook generates research figures in results/figures/, including OOF precision comparison, threshold trade-off, final confusion matrix and exploratory F1 comparison.
 
-nstallation and usage
+installation and usage
 Use Python 3 and install the required packages:
 
-python -m pip install numpy pandas matplotlib seaborn scikit-learn imbalanced-learn scipy statsmodels jupyter
+```python -m pip install numpy pandas matplotlib seaborn scikit-learn imbalanced-learn scipy statsmodels jupyter```
 
 Once the repository's dependency file is finalized, use python -m pip install -r requirements.txt instead.
 1. Download or clone the repository.
